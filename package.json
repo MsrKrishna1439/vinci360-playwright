@@ -1,0 +1,21 @@
+{
+  "name": "vinci360-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "excel:sample": "node scripts/createSampleChannelsExcel.js",
+    "test:social": "playwright test addSocialChannels",
+    "excel:social": "node scripts/createSocialChannelsExcel.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "typescript": "^5.4.0"
+  }
+}
